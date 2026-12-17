@@ -1,0 +1,24 @@
+# Power BI temporary / local files
+*.tmp
+*.temp
+~$*
+*.bak
+
+# Local data extracts (review before committing)
+*.sqlite
+*.db
+*.parquet
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
